@@ -1,0 +1,7 @@
+{
+  "name": "NutriSnap: AI Meal Planner",
+  "description": "分析您的餐食照片，获取即时营养分析、个性化 7 天饮食计划以及由 Gemini AI 驱动的智能购物清单。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
